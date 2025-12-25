@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Sry — It’s My Last Proposal (Deepika)</title>
+
+  <meta name="description" content="Sry it's my last proposal — a sincere message for Deepika, written from the heart.">
+  <meta name="keywords" content="sry it's my last proposal, proposal website, deepika message">
+
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, Poppins, Arial;
+      background: radial-gradient(120% 120% at 50% -10%, #ffc2d4 0%, #ff5f8b 45%, #2a0f1d 100%);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card {
+      width: 100%;
+      max-width: 780px;
+      background: rgba(255,182,193,.08);
+      border: 1px solid rgba(255,182,193,.25);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 25px 50px rgba(255,105,135,.25);
+      backdrop-filter: blur(16px);
+    }
+    h1 { margin-top: 0; font-size: 2.1rem; }
+    button {
+      background:#ff7aa2; color:#fff; border:0; padding:12px 22px;
+      border-radius:16px; font-weight:600; cursor:pointer;
+    }
+    #message { display:none; margin-top:14px; line-height:1.6; }
+    .signature { margin-top:18px; opacity:.9; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Deepika — this is my last proposal ❤️</h1>
+
+    <p>I made this page because I wanted to tell you something honestly and respectfully.</p>
+
+    <button onclick="toggle()">Tap to read</button>
+
+    <div id="message">
+      Deepika, my feelings for you are real and sincere. I don’t want to rush or pressure you.
+      I simply wanted you to know the truth: I deeply like you, I respect you, and I care about you.
+      <br><br>
+      Whatever your answer is, I will respect it. Thank you for being someone truly special.
+    </div>
+
+    <p class="signature">— Someone who truly cares</p>
+  </div>
+
+  <script>
+    function toggle() {
+      const m = document.getElementById("message");
+      m.style.display = (m.style.display === "block") ? "none" : "block";
+    }
+  </script>
+</body>
+</html>
